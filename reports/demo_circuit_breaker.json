@@ -1,0 +1,47 @@
+{
+  "final_state": "closed",
+  "failure_count": 0,
+  "success_count": 0,
+  "transition_log": [
+    {
+      "from": "closed",
+      "to": "open",
+      "reason": "failure_threshold_reached",
+      "ts": 1778643628.6078892
+    },
+    {
+      "from": "open",
+      "to": "half_open",
+      "reason": "reset_timeout_elapsed",
+      "ts": 1778643628.9579926
+    },
+    {
+      "from": "half_open",
+      "to": "closed",
+      "reason": "probe_success",
+      "ts": 1778643628.9580004
+    }
+  ],
+  "events": [
+    {
+      "step": "fail_1",
+      "state": "closed",
+      "error": "simulated failure"
+    },
+    {
+      "step": "fail_2",
+      "state": "open",
+      "error": "simulated failure"
+    },
+    {
+      "step": "open_fail_fast",
+      "state": "open",
+      "error": "circuit demo_primary is open"
+    },
+    {
+      "step": "half_open_probe",
+      "state": "closed",
+      "result": "ok"
+    }
+  ]
+}

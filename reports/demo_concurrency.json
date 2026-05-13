@@ -1,0 +1,38 @@
+{
+  "scenario": "concurrency_demo_healthy",
+  "sequential": {
+    "total_requests": 120,
+    "availability": 1.0,
+    "error_rate": 0.0,
+    "latency_p50_ms": 0.12,
+    "latency_p95_ms": 230.68,
+    "latency_p99_ms": 234.13,
+    "fallback_success_rate": 0.0,
+    "cache_hit_rate": 0.725,
+    "circuit_open_count": 0,
+    "recovery_time_ms": null,
+    "estimated_cost": 0.01781,
+    "estimated_cost_saved": 0.087,
+    "scenarios": {}
+  },
+  "concurrent": {
+    "total_requests": 120,
+    "availability": 1.0,
+    "error_rate": 0.0,
+    "latency_p50_ms": 0.3,
+    "latency_p95_ms": 226.12,
+    "latency_p99_ms": 233.79,
+    "fallback_success_rate": 0.0,
+    "cache_hit_rate": 0.6333,
+    "circuit_open_count": 0,
+    "recovery_time_ms": null,
+    "estimated_cost": 0.02604,
+    "estimated_cost_saved": 0.076,
+    "scenarios": {}
+  },
+  "delta": {
+    "availability": 0.0,
+    "latency_p95_ms": -4.56,
+    "cache_hit_rate": -0.0917
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "ttl_seconds": 1,
+  "similarity_threshold": 0.6,
+  "probe_results": [
+    {
+      "query": "Summarize refund policy for 2024 deadline",
+      "cache_hit": true,
+      "score": 1.0,
+      "value": "Policy 2024"
+    },
+    {
+      "query": "Summarize refund policy for 2026 deadline",
+      "cache_hit": false,
+      "score": 0.8571,
+      "value": null
+    },
+    {
+      "query": "Give me account balance for user 123",
+      "cache_hit": false,
+      "score": 0.0,
+      "value": null
+    },
+    {
+      "query": "Explain admission FAQ in 5 bullets (post-ttl)",
+      "cache_hit": false,
+      "score": 0.0,
+      "value": null
+    }
+  ],
+  "cache_hit_log": [
+    {
+      "query": "Summarize refund policy for 2024 deadline",
+      "matched_query": "Summarize refund policy for 2024 deadline",
+      "score": 1.0
+    }
+  ],
+  "blocked_false_hits": [
+    {
+      "query": "Summarize refund policy for 2026 deadline",
+      "matched_query": "Summarize refund policy for 2024 deadline",
+      "score": 0.8571
+    }
+  ]
+}

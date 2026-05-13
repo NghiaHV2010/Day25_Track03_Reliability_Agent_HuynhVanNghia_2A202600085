@@ -1,0 +1,51 @@
+{
+  "probe_results": [
+    {
+      "query": "Summarize refund policy for 2024 deadline",
+      "cache_returned": true,
+      "score": 1.0,
+      "response_preview": "Policy version 2024"
+    },
+    {
+      "query": "Summarize refund policy for 2026 deadline",
+      "cache_returned": false,
+      "score": 0.8571,
+      "response_preview": null
+    },
+    {
+      "query": "Explain refund policy exceptions for late submission",
+      "cache_returned": true,
+      "score": 1.0,
+      "response_preview": "Late submission exceptions"
+    },
+    {
+      "query": "Give me account balance for user 123",
+      "cache_returned": false,
+      "score": 0.0,
+      "response_preview": null
+    }
+  ],
+  "cache_hit_log": [
+    {
+      "query": "Summarize refund policy for 2024 deadline",
+      "matched_query": "Summarize refund policy for 2024 deadline",
+      "score": 1.0
+    },
+    {
+      "query": "Explain refund policy exceptions for late submission",
+      "matched_query": "Explain refund policy exceptions for late submission",
+      "score": 1.0
+    }
+  ],
+  "blocked_false_hits": [
+    {
+      "query": "Summarize refund policy for 2026 deadline",
+      "matched_query": "Summarize refund policy for 2024 deadline",
+      "score": 0.8571
+    }
+  ],
+  "summary": {
+    "total_hits": 2,
+    "blocked_false_hits": 1
+  }
+}

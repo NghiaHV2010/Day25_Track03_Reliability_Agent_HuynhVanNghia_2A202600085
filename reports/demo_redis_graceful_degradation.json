@@ -1,0 +1,16 @@
+{
+  "redis_reachable": false,
+  "cache_set_raised": false,
+  "cache_get_raised": false,
+  "cache_get_result": {
+    "value": null,
+    "score": 0.0
+  },
+  "gateway_result": {
+    "route": "primary:primary",
+    "provider": "primary",
+    "cache_hit": false,
+    "error": null
+  },
+  "expectation": "No crash even when Redis is unreachable; gateway still returns provider response."
+}
